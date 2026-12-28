@@ -69,8 +69,6 @@ python save/patch_v4c.py
 
 ## 目录
 
-> 仓库根目录附有 `dust-to-the-end-base-optimizer.zip`（完整目录快照）。解压后即为下表结构，可直接 `git init` 使用。
-
 ```
 docs/
   00-AI复现手册.md       ← 给「另一个 AI」的总流程（8 阶段 / 参数化 / 扩写配方）

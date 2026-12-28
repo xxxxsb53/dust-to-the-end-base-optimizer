@@ -1,0 +1,16 @@
+rid,name_en,name_zh,electricity,need_slave,add_safety,add_happiness,product_num,max_num,note
+0,Base,Shelter,0,0,100,60,0,1,基地 人口+5 供电+5 补给+10 容量300
+1,Living,Room 起居室,1,0,0,2,0,,邻矿房+3幸福 人口+4
+2,Dining,Room 餐厅,1,0,0,0,0,,补给13 邻宿舍/仓库+2补给 邻矿房+2幸福
+3,Infirmary,医务室,2,1,0,0,0,,必建
+4,Power,电力室,0,0,0,0,0,9999,供电+6 邻非矿房-2幸福
+7,Warehouse,仓库,1,0,0,0,0,,容量600 邻矿房+1容量 邻宿舍+150
+8,Dormitory,宿舍,1,0,0,1,0,,人口+5 邻矿房+1幸福
+12,IronMine,铁矿房,6,5,0,0,260,,ProductNum260 邻铁矿脉+70
+20,SolitaryCell,禁闭室,0,0,4,0,0,9999,对所有相邻房间-1幸福
+21,ControlRoom,控制室,5,1,0,0,0,5,必建
+22,TradingRoom,交易所,5,1,-5,0,0,5,售卖出口 满配5座
+23,Garage,维修车间,5,1,0,0,0,3,必建
+24,Prospecting,勘探室,1,0,0,0,0,4,
+101,OpenSpace,空地,0,0,0,0,0,9999,
+202,IronVein,铁矿脉,0,0,0,0,0,6,EffectType7 邻矿房+70
