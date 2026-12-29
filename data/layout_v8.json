@@ -1,0 +1,28 @@
+{
+ "viol": 0.0,
+ "prod": 19083.6,
+ "detail": {
+  "prod": 19083.6,
+  "raw": 6840,
+  "rate": 1.0,
+  "hap": 279,
+  "elec": 0,
+  "sup": 485,
+  "sup_need": 484,
+  "pop": 121,
+  "carry": 19150,
+  "iron": 22,
+  "need": 110,
+  "avail": 111,
+  "staff": 10,
+  "wh": 16,
+  "pow": 41,
+  "liv": 29,
+  "dorm": 0,
+  "work": 0,
+  "rest": 31,
+  "trade": 5,
+  "guard": 1,
+  "ctrl": 2
+ }
+}
